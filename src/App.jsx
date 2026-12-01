@@ -97,14 +97,14 @@ function App() {
           <h2>About Alok Digital Studio</h2>
 
           <p>
-            Since <strong>2015</strong>, Alok Digital Studio has successfully
+            Since <strong>2012</strong>, Alok Digital Studio has successfully
             covered <strong>700+ weddings</strong> with professional photography
             and cinematography.
           </p>
 
           <p>
             We provide Wedding Photography, Cinematic Video, Pre Wedding,
-            Drone Shoot, Baby Shoot, Candid Photography, Event Shoot,
+            Drone Shoot, Baby Shoot, Candid Photography, Event Shoot,Photo Frame,Song shoot,
             Video Editing and Album Design.
           </p>
 
@@ -166,30 +166,7 @@ function App() {
 
   <div className="gallery-grid">
 
-    <a href="/photos/Gallery/01 (1).jpg" target="_blank">
-  <img src="/photos/Gallery/01 (1).jpg" alt="Wedding Photography" />
-</a>
-    <a href="/photos/Gallery/01 (2).jpg" target="_blank">
-  <img src="/photos/Gallery/01 (2).jpg" alt="Wedding Photography" />
-</a>
-
-<a href="/photos/Gallery/01 (3).jpg" target="_blank">
-  <img src="/photos/Gallery/01 (3).jpg" alt="Wedding Photography" />
-</a>
-
-<a href="/photos/Gallery/01 (4).jpg" target="_blank">
-  <img src="/photos/Gallery/01 (4).jpg" alt="Wedding Photography" />
-</a>
-<a href="/photos/Gallery/01 (5).jpg" target="_blank">
-  <img src="/photos/Gallery/01 (5).jpg" alt="Wedding Photography" />
-</a>
-   <a href="/photos/Gallery/02 (1).jpg" target="_blank">
-  <img src="/photos/Gallery/02 (1).jpg" alt="Wedding Photography" />
-</a>
-
-<a href="/photos/Gallery/02 (2).jpg" target="_blank">
-  <img src="/photos/Gallery/02 (2).jpg" alt="Wedding Photography" />
-</a>
+    
 
 <a href="/photos/Gallery/04.jpeg" target="_blank">
   <img src="/photos/Gallery/04.jpeg" alt="Wedding Photography" />
@@ -222,10 +199,10 @@ function App() {
 
   <div className="price-grid">
 
-    {/* ₹10,000 */}
+    {/* ₹15,000 */}
     <div className="price-card">
       <h3>Only Video</h3>
-      <h4>₹10,000</h4>
+      <h4>₹15,000</h4>
       <ul>
         <li>Traditional Video</li>
       </ul>
@@ -262,7 +239,7 @@ function App() {
         <li>Traditional Video</li>
         <li>Traditional Photo</li>
         <li>25 Page Album</li>
-        <li>4 LED TV</li>
+        <li>2 LED TV (Available Within 10KM only)</li>
       </ul>
     </div>
 
@@ -279,24 +256,9 @@ function App() {
       </ul>
     </div>
 
-    {/* ₹45,000 */}
+    {/* ₹50,000 */}
     <div className="price-card">
       <h3>Cinematic + Candid</h3>
-      <h4>₹45,000</h4>
-      <ul>
-        <li>Traditional Video</li>
-        <li>Traditional Photo</li>
-        <li>1 Day Cinematic</li>
-        <li>1 Day Candid</li>
-        <li>30 Page Album</li>
-        <li>1 Day Drone</li>
-        <li>3 Day Work — Tilak, Haldi & Barat</li>
-      </ul>
-    </div>
-
-    {/* ₹50,000 */}
-    <div className="price-card featured">
-      <h3>Royal Wedding Package</h3>
       <h4>₹50,000</h4>
       <ul>
         <li>Traditional Video</li>
@@ -305,15 +267,30 @@ function App() {
         <li>1 Day Candid</li>
         <li>30 Page Album</li>
         <li>1 Day Drone</li>
-        <li>4 LED TV</li>
-        <li>3 Day Work — Tilak, Haldi & Barat</li>
+        <li>3 Day Work — Tilak, Haldi & Vivah</li>
       </ul>
     </div>
 
-    {/* ₹70,000 */}
+    {/* ₹55,000 */}
+    <div className="price-card featured">
+      <h3>Royal Wedding Package</h3>
+      <h4>₹55,000</h4>
+      <ul>
+        <li>Traditional Video</li>
+        <li>Traditional Photo</li>
+        <li>1 Day Cinematic</li>
+        <li>1 Day Candid</li>
+        <li>30 Page Album</li>
+        <li>1 Day Drone</li>
+        <li>2 LED TV (Available Within 10KM only)</li>
+        <li>3 Day Work — Tilak, Haldi & Vivah</li>
+      </ul>
+    </div>
+
+    {/* ₹90,000 */}
     <div className="price-card">
       <h3>3 Day Wedding Package</h3>
-      <h4>₹70,000</h4>
+      <h4>₹90,000</h4>
       <ul>
         <li>Traditional Video</li>
         <li>Traditional Photo</li>
@@ -322,33 +299,13 @@ function App() {
         <li>2 Day Drone</li>
         <li>1 Day Crane Camera</li>
         <li>1 Day Wall TV (8×12)</li>
-        <li>3 Day Work — Tilak, Haldi & Barat</li>
-      </ul>
-    </div>
-
-    {/* ₹1,10,000 */}
-    <div className="price-card">
-      <h3>Premium 3 Day Package</h3>
-      <h4>₹1,10,000</h4>
-      <ul>
-        <li>Traditional Video</li>
-        <li>Traditional Photo</li>
-        <li>3 Day Cinematic</li>
-        <li>1 Day Candid</li>
-        <li>2 Day Drone</li>
-        <li>1 Day Crane Camera</li>
-        <li>1 Day Wall TV (8×12)</li>
-        <li>Pre-Wedding — 1 Song</li>
-        <li>10 Reels</li>
-        <li>45 Page Album</li>
-        <li>1 Mini Album</li>
-        <li>3 Day Work — Tilak, Haldi & Barat</li>
+        <li>3 Day Work — Tilak, Haldi & Vivah</li>
       </ul>
     </div>
 
     {/* ₹1,40,000 */}
     <div className="price-card">
-      <h3>Royal 4 Day Package</h3>
+      <h3>Premium 3 Day Package</h3>
       <h4>₹1,40,000</h4>
       <ul>
         <li>Traditional Video</li>
@@ -358,11 +315,33 @@ function App() {
         <li>2 Day Drone</li>
         <li>1 Day Crane Camera</li>
         <li>1 Day Wall TV (8×12)</li>
-        <li>Pre-Wedding — 2 Songs</li>
-        <li>20 Reels</li>
+        <li>Pre-Wedding — 1 Song</li>
+        <li>5 Reels</li>
         <li>45 Page Album</li>
         <li>1 Mini Album</li>
-        <li>4 Day Work — Tilak, Haldi, Mehndi & Barat</li>
+        <li>3 Day Work — Tilak, Haldi & Vivah</li>
+    <li>Note: Travelling expenses for the Pre-Wedding shoot will be borne by the client.</li>
+      </ul>
+    </div>
+
+    {/* ₹1,80,000 */}
+    <div className="price-card">
+      <h3>Royal 4 Day Package</h3>
+      <h4>₹1,80,000</h4>
+      <ul>
+        <li>Traditional Video</li>
+        <li>Traditional Photo</li>
+        <li>3 Day Cinematic</li>
+        <li>1 Day Candid</li>
+        <li>2 Day Drone</li>
+        <li>1 Day Crane Camera</li>
+        <li>1 Day Wall TV (8×12)</li>
+        <li>Pre-Wedding — 2 Songs</li>
+        <li>10 Reels</li>
+        <li>45 Page Album</li>
+        <li>1 Mini Album</li>
+        <li>4 Day Work — Tilak, Haldi, Mehndi & Vivah</li>
+        <li>Note: Travelling expenses for the Pre-Wedding shoot will be borne by the client.</li>
       </ul>
     </div>
 
@@ -399,11 +378,13 @@ function App() {
     <div className="extra-service-card">
       <h3>💑 Pre-Wedding — 1 Song Shoot</h3>
       <p>₹35,000</p>
+      <p>Note: Travelling expenses for the Pre-Wedding shoot will be borne by the client.</p>
     </div>
 
     <div className="extra-service-card">
       <h3>💑 Pre-Wedding — 2 Song Shoot</h3>
       <p>₹50,000</p>
+      <p>Note: Travelling expenses for the Pre-Wedding shoot will be borne by the client.</p>
     </div>
 
     <div className="extra-service-card">
@@ -486,7 +467,43 @@ function App() {
     </div>
 
   </div>
+<div className="social-links">
 
+  {/* Instagram */}
+  <a
+    href="https://www.instagram.com/alok_wedding_movie_maker?cnvx=MXhoN3FvbmZoYWVieQ=="
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Instagram"
+    className="instagram"
+  >
+    <svg viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="3" width="18" height="18" rx="5"
+        stroke="currentColor" strokeWidth="2"/>
+      <circle cx="12" cy="12" r="4"
+        stroke="currentColor" strokeWidth="2"/>
+      <circle cx="18" cy="6" r="1.2" fill="currentColor"/>
+    </svg>
+  </a>
+
+  {/* Facebook */}
+  <a
+    href="https://www.facebook.com/share/1CP9CdDVru/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Facebook"
+    className="facebook"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1
+      c0-.9.3-1.5 1.6-1.5h1.6V3.9
+      C16 3.8 15.1 3.7 14.1 3.7
+      c-2.7 0-4.5 1.6-4.5 4.6V10H7v3h2.6v8
+      h3.9z"/>
+    </svg>
+  </a>
+
+</div>
 </section>
     </>
   );
