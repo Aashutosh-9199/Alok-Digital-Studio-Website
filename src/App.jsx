@@ -243,10 +243,10 @@ function App() {
       </ul>
     </div>
 
-    {/* ₹40,000 */}
+    {/* ₹45,000 */}
     <div className="price-card">
       <h3>Cinematic Package</h3>
-      <h4>₹40,000</h4>
+      <h4>₹45,000</h4>
       <ul>
         <li>Traditional Video</li>
         <li>Traditional Photo</li>
@@ -256,10 +256,10 @@ function App() {
       </ul>
     </div>
 
-    {/* ₹50,000 */}
+    {/* ₹55,000 */}
     <div className="price-card">
       <h3>Cinematic + Candid</h3>
-      <h4>₹50,000</h4>
+      <h4>₹55,000</h4>
       <ul>
         <li>Traditional Video</li>
         <li>Traditional Photo</li>
@@ -271,10 +271,10 @@ function App() {
       </ul>
     </div>
 
-    {/* ₹55,000 */}
+    {/* ₹60,000 */}
     <div className="price-card featured">
       <h3>Royal Wedding Package</h3>
-      <h4>₹55,000</h4>
+      <h4>₹60,000</h4>
       <ul>
         <li>Traditional Video</li>
         <li>Traditional Photo</li>
