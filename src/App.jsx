@@ -233,7 +233,7 @@ function App() {
 
     {/* ₹35,000 */}
     <div className="price-card">
-      <h3>Traditional + 4 LED TV</h3>
+      <h3>Traditional + 2 LED TV</h3>
       <h4>₹35,000</h4>
       <ul>
         <li>Traditional Video</li>
@@ -362,7 +362,7 @@ function App() {
 
     <div className="extra-service-card">
       <h3>🎥 Cinematic</h3>
-      <p>₹15,000 / Day</p>
+      <p>₹20,000 / Day</p>
     </div>
 
     <div className="extra-service-card">
@@ -390,6 +390,10 @@ function App() {
     <div className="extra-service-card">
       <h3>🎬 Crane Camera</h3>
       <p>₹12,000 / Day</p>
+    </div>
+<div className="extra-service-card">
+      <h3>🎬 Music Video Production</h3>
+      <p>Starting at ₹20,000 </p>
     </div>
 
   </div>
